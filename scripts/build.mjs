@@ -6,6 +6,7 @@ import { legalCopy } from '../legal-copy.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://sandervkn-git.github.io/tobido/';
+const captureBuild = 185;
 const paths = ['home', 'privacy', 'support'];
 const escape = (value) => String(value).replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -17,7 +18,8 @@ function pathFor(lang, page) {
 
 function assetName(source, lang) {
   const localized = `${source}-nl.webp`;
-  return lang === 'nl' && existsSync(join(root, 'assets', localized)) ? localized : `${source}.webp`;
+  const file = lang === 'nl' && existsSync(join(root, 'assets', localized)) ? localized : `${source}.webp`;
+  return `${file}?v=${captureBuild}`;
 }
 
 function screenshot(source, lang, prefix, alt, width, height, attributes = 'loading="lazy" decoding="async"') {
