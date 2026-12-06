@@ -6,7 +6,8 @@ import { legalCopy } from '../legal-copy.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://sandervkn-git.github.io/tobido/';
-const captureBuild = 185;
+const captureBuild = 186;
+const iconPath = 'assets/app-icon.png?v=186';
 const paths = ['home', 'privacy', 'support'];
 const escape = (value) => String(value).replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -83,7 +84,7 @@ function home(copy, lang, prefix) {
       </div>
     </section>
     <section class="shell cloud-section" aria-labelledby="cloud-title">
-      <div class="cloud-art" aria-hidden="true"><div class="cloud-ring"></div><img src="${prefix}assets/app-icon.png" width="100" height="100" alt="" loading="lazy"></div>
+      <div class="cloud-art" aria-hidden="true"><div class="cloud-ring"></div><img src="${prefix}${iconPath}" width="100" height="100" alt="" loading="lazy"></div>
       <div><h2 id="cloud-title">${escape(copy.cloudHeading)}</h2><p>${escape(copy.cloudLead)}</p>
       <a class="text-link" href="privacy/">${escape(copy.policyLink)}</a></div>
     </section>`;
@@ -124,21 +125,22 @@ function html(lang, page) {
   <meta property="og:title" content="${escape(title)}">
   <meta property="og:description" content="${escape(page === 'home' ? copy.description : copy.pageDescription)}">
   <meta property="og:url" content="${origin}${here}">
-  <meta property="og:image" content="${origin}assets/${page === 'home' ? assetName('mac-workspace', lang) : 'app-icon.png'}">
+  <meta property="og:image" content="${origin}${page === 'home' ? `assets/${assetName('mac-workspace', lang)}` : iconPath}">
   <link rel="canonical" href="${origin}${here}">
   <link rel="alternate" hreflang="en" href="${origin}${pathFor('en', page)}">
   <link rel="alternate" hreflang="nl" href="${origin}${pathFor('nl', page)}">
   <link rel="alternate" hreflang="x-default" href="${origin}${pathFor('en', page)}">
-  <link rel="icon" type="image/png" href="${prefix}assets/app-icon.png">
-  <link rel="apple-touch-icon" href="${prefix}assets/app-icon.png">
-  <link rel="stylesheet" href="${prefix}site.css">
-  ${page === 'home' ? `<script type="module" src="${prefix}demo.mjs"></script>` : ''}
+  <link rel="icon" type="image/png" href="${prefix}${iconPath}">
+  <link rel="apple-touch-icon" href="${prefix}${iconPath}">
+  <link rel="stylesheet" href="${prefix}site.css?v=186">
+  ${page === 'home' ? `<link rel="stylesheet" href="${prefix}demo.css?v=186">
+  <script type="module" src="${prefix}demo.mjs?v=186"></script>` : ''}
 </head>
 <body${page === 'home' ? '' : ' class="inner-page"'}>
   <a class="skip" href="#main">${escape(copy.skip)}</a>
   <header class="site-header">
     <div class="shell site-nav">
-      <a class="brand" href="${href('home')}"><img src="${prefix}assets/app-icon.png" width="31" height="31" alt="">Tobi Do</a>
+      <a class="brand" href="${href('home')}"><img src="${prefix}${iconPath}" width="31" height="31" alt="">Tobi Do</a>
       <nav class="site-links" aria-label="${lang === 'nl' ? 'Hoofdnavigatie' : 'Main navigation'}">
         <a href="${href('home')}#features">${escape(copy.features)}</a>
         <a href="${href('home')}#screenshots">${escape(copy.devices)}</a>
@@ -150,7 +152,7 @@ function html(lang, page) {
   <main id="main">${content}</main>
   <footer class="site-footer">
     <div class="shell footer-row">
-      <a class="brand" href="${href('home')}"><img src="${prefix}assets/app-icon.png" width="27" height="27" alt="">Tobi Do</a>
+      <a class="brand" href="${href('home')}"><img src="${prefix}${iconPath}" width="27" height="27" alt="">Tobi Do</a>
       <div><a href="${href('privacy')}">${escape(copy.privacy)}</a><a href="${href('support')}">${escape(copy.support)}</a></div>
       <small>© ${new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: 'Europe/Amsterdam' }).format(new Date())} Sander Voskuilen</small>
     </div>
