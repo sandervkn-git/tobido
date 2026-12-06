@@ -7,6 +7,7 @@ import { legalCopy } from '../legal-copy.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://sandervkn-git.github.io/tobido/';
 const captureBuild = 186;
+const demoRevision = 'first-run-186';
 const iconPath = 'assets/app-icon.png?v=186';
 const paths = ['home', 'privacy', 'support'];
 const escape = (value) => String(value).replace(/[&<>"']/g, (c) => ({
@@ -133,8 +134,9 @@ function html(lang, page) {
   <link rel="icon" type="image/png" href="${prefix}${iconPath}">
   <link rel="apple-touch-icon" href="${prefix}${iconPath}">
   <link rel="stylesheet" href="${prefix}site.css?v=186">
-  ${page === 'home' ? `<link rel="stylesheet" href="${prefix}demo.css?v=186">
-  <script type="module" src="${prefix}demo.mjs?v=186"></script>` : ''}
+  ${page === 'home' ? `<link rel="stylesheet" href="${prefix}demo.css?v=${demoRevision}">
+  <link rel="stylesheet" href="${prefix}demo-onboarding.css?v=${demoRevision}">
+  <script type="module" src="${prefix}demo.mjs?v=${demoRevision}"></script>` : ''}
 </head>
 <body${page === 'home' ? '' : ' class="inner-page"'}>
   <a class="skip" href="#main">${escape(copy.skip)}</a>

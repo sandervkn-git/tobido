@@ -48,7 +48,7 @@ export const legalCopy = {
         {
           title: 'Website and browser demo',
           paragraphs: [
-            'The demo opens with sample data, requires no sign-in and keeps changes in the memory of the open page. Your entries stay in your browser and are discarded when you reload or close the page. The demo has no connection to your native Tobi Do workspace or Apple Account.',
+            'You can start with an empty workspace or open the example workspace. The demo requires no sign-in and keeps changes in the memory of the open page. Your entries stay in your browser and are discarded when you reload or close the page. The demo has no connection to your native Tobi Do workspace or Apple Account.',
             'This website uses no advertising or analytics trackers. GitHub Pages hosts the site and logs visitors’ IP addresses for security. GitHub’s privacy statement explains how it handles that information.',
           ],
           links: [{ label: 'GitHub Pages and visitor data', href: githubPages }, { label: 'GitHub Privacy Statement', href: githubPrivacy }],
@@ -148,7 +148,7 @@ export const legalCopy = {
         {
           title: 'Website en browserdemo',
           paragraphs: [
-            'De demo start met voorbeeldgegevens. Je hoeft niet in te loggen. Wijzigingen blijven in het geheugen van de geopende pagina en verdwijnen als je de pagina vernieuwt of sluit. De demo heeft geen verbinding met je werkruimte in de app of je Apple Account.',
+            'Je kunt met een lege werkruimte starten of de voorbeeldwerkruimte openen. Je hoeft niet in te loggen. Wijzigingen blijven in het geheugen van de geopende pagina en verdwijnen als je de pagina vernieuwt of sluit. De demo heeft geen verbinding met je werkruimte in de app of je Apple Account.',
             'Deze website gebruikt geen advertentie- of analysetrackers. GitHub Pages host de site en registreert IP-adressen van bezoekers voor beveiligingsdoeleinden. In het privacybeleid van GitHub lees je hoe GitHub daarmee omgaat.',
           ],
           links: [{ label: 'GitHub Pages en bezoekersgegevens', href: githubPages }, { label: 'Privacybeleid van GitHub', href: githubPrivacy }],
