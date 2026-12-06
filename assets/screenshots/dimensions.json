@@ -1,0 +1,198 @@
+{
+  "en": {
+    "quick-add": {
+      "width": 640,
+      "height": 444
+    },
+    "quick-view": {
+      "width": 1280,
+      "height": 800
+    },
+    "keyboard": {
+      "width": 560,
+      "height": 768
+    },
+    "due-date-detail": {
+      "width": 1206,
+      "height": 2622
+    },
+    "due-reminders": {
+      "width": 1206,
+      "height": 2622
+    },
+    "attachments-ios": {
+      "width": 1900,
+      "height": 1425
+    },
+    "formatting": {
+      "width": 900,
+      "height": 450
+    },
+    "kanban-view": {
+      "width": 1900,
+      "height": 1425
+    },
+    "list-view": {
+      "width": 1900,
+      "height": 1425
+    },
+    "templates": {
+      "width": 900,
+      "height": 450
+    },
+    "folders": {
+      "width": 1248,
+      "height": 717
+    },
+    "pinned": {
+      "width": 1253,
+      "height": 717
+    },
+    "list-divider": {
+      "width": 1377,
+      "height": 717
+    },
+    "board-divider": {
+      "width": 1900,
+      "height": 1425
+    },
+    "list-sections": {
+      "width": 1248,
+      "height": 717
+    },
+    "sorting": {
+      "width": 1248,
+      "height": 740
+    },
+    "bulk-move": {
+      "width": 1248,
+      "height": 717
+    },
+    "labels": {
+      "width": 900,
+      "height": 450
+    },
+    "filters": {
+      "width": 1248,
+      "height": 717
+    },
+    "platform-mac": {
+      "width": 1280,
+      "height": 800
+    },
+    "platform-iphone": {
+      "width": 1206,
+      "height": 2622
+    },
+    "platform-ipad": {
+      "width": 1900,
+      "height": 1425
+    },
+    "icloud": {
+      "width": 1900,
+      "height": 1425
+    },
+    "sharing": {
+      "width": 350,
+      "height": 305
+    }
+  },
+  "nl": {
+    "quick-add": {
+      "width": 640,
+      "height": 444
+    },
+    "quick-view": {
+      "width": 1280,
+      "height": 800
+    },
+    "keyboard": {
+      "width": 560,
+      "height": 768
+    },
+    "due-date-detail": {
+      "width": 1206,
+      "height": 2622
+    },
+    "due-reminders": {
+      "width": 1206,
+      "height": 2622
+    },
+    "attachments-ios": {
+      "width": 1900,
+      "height": 1425
+    },
+    "formatting": {
+      "width": 900,
+      "height": 450
+    },
+    "kanban-view": {
+      "width": 1900,
+      "height": 1425
+    },
+    "list-view": {
+      "width": 1900,
+      "height": 1425
+    },
+    "templates": {
+      "width": 900,
+      "height": 450
+    },
+    "folders": {
+      "width": 1248,
+      "height": 720
+    },
+    "pinned": {
+      "width": 1253,
+      "height": 720
+    },
+    "list-divider": {
+      "width": 1422,
+      "height": 720
+    },
+    "board-divider": {
+      "width": 1900,
+      "height": 1425
+    },
+    "list-sections": {
+      "width": 1248,
+      "height": 720
+    },
+    "sorting": {
+      "width": 1248,
+      "height": 743
+    },
+    "bulk-move": {
+      "width": 1248,
+      "height": 720
+    },
+    "labels": {
+      "width": 900,
+      "height": 450
+    },
+    "filters": {
+      "width": 1248,
+      "height": 720
+    },
+    "platform-mac": {
+      "width": 1280,
+      "height": 800
+    },
+    "platform-iphone": {
+      "width": 1206,
+      "height": 2622
+    },
+    "platform-ipad": {
+      "width": 1900,
+      "height": 1425
+    },
+    "icloud": {
+      "width": 1900,
+      "height": 1425
+    },
+    "sharing": {
+      "width": 350,
+      "height": 305
+    }
+  }
+}

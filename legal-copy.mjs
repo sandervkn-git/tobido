@@ -2,8 +2,6 @@ const supportEmail = 's.voskuilen@gmail.com';
 const supportLink = { label: supportEmail, href: `mailto:${supportEmail}` };
 const githubPrivacy = 'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement';
 const githubPages = 'https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection';
-const googlePrivacy = 'https://policies.google.com/privacy';
-const dutchPrivacyAuthority = 'https://autoriteitpersoonsgegevens.nl/nl/zelf-doen/privacyrechten/klacht-over-gebruik-persoonsgegevens';
 const appleSync = {
   en: { label: 'Manage iCloud sync on your devices', href: 'https://support.apple.com/en-us/118225' },
   nl: { label: 'iCloud-synchronisatie beheren', href: 'https://support.apple.com/nl-nl/118225' },
@@ -13,20 +11,20 @@ export const legalCopy = {
   en: {
     privacy: {
       title: 'Tobi Do Privacy Policy',
-      intro: 'This policy covers Tobi Do for iPhone, iPad and Mac, this website, and the browser demo. Sander Voskuilen develops Tobi Do and handles its support and privacy requests. Effective 6 December 2026.',
+      intro: 'This policy covers Tobi Do for iPhone, iPad and Mac and this website. Tobi Do is developed by Sander Voskuilen. Effective 6 December 2026.',
       sections: [
         {
           title: 'What the app stores',
           paragraphs: [
-            'Tobi Do stores the workspace you create or edit on your device. This includes lists, folders, tasks and subtasks, notes, links, attachments, templates, dates, priorities, and reminder and view preferences. The app uses that information to show and organise your work and to schedule the reminders you choose.',
+            'Tobi Do stores the workspace you create or edit on your device. This includes lists, folders, sections, tasks and subtasks, descriptions, labels, links, attachments, templates, dates, priorities, and reminder and view preferences. The app uses this data to organise your work and schedule the reminders you set.',
             'You can manage tasks locally without a Tobi Do account. The app has no advertising or analytics trackers. Tobi Do does not operate a separate server for your workspace.',
           ],
         },
         {
           title: 'Sync and sharing through iCloud',
           paragraphs: [
-            'When iCloud is available and enabled for Tobi Do, Apple CloudKit syncs eligible workspace data between devices signed in to the same Apple Account. Apple hosts this data in the private CloudKit database associated with your account. The developer does not have routine access to your private workspace through CloudKit.',
-            'When you share a list, Apple CloudKit makes its shared contents, including tasks, notes and attachments, available to participants according to their access permissions. Apple handles the invitation and participant details for this purpose. Participants with editing access can change shared content, and those changes sync to the other participants.',
+            'When iCloud is available and enabled for Tobi Do, Apple CloudKit syncs eligible workspace data between devices signed in to the same Apple Account. Apple stores this data in your account’s private CloudKit database. The developer cannot access your workspace, including your tasks, lists, notes and attachments, or retrieve, provide or delete that content on your behalf.',
+            'When you choose to share a list, CloudKit makes its contents available to the participants you invite. You control their access. Changes made by participants with editing access sync to the others.',
           ],
           links: [{ label: 'Apple Privacy Policy', href: 'https://www.apple.com/legal/privacy/' }, appleSync.en],
         },
@@ -46,40 +44,24 @@ export const legalCopy = {
           links: [appleSync.en],
         },
         {
-          title: 'Website and browser demo',
+          title: 'Technical support correspondence',
           paragraphs: [
-            'You can start with an empty workspace or open the example workspace. The demo requires no sign-in and keeps changes in the memory of the open page. Your entries stay in your browser and are discarded when you reload or close the page. The demo has no connection to your native Tobi Do workspace or Apple Account.',
+            'If you contact technical support, the information in your message and the details needed to reply are used and kept as long as needed for that support.',
+          ],
+        },
+        {
+          title: 'Website hosting',
+          paragraphs: [
             'This website uses no advertising or analytics trackers. GitHub Pages hosts the site and logs visitors’ IP addresses for security. GitHub’s privacy statement explains how it handles that information.',
           ],
           links: [{ label: 'GitHub Pages and visitor data', href: githubPages }, { label: 'GitHub Privacy Statement', href: githubPrivacy }],
-        },
-        {
-          title: 'Support email',
-          paragraphs: [
-            'If you email for support, Sander Voskuilen receives your email address and any information, screenshots or attachments you choose to send through Gmail. This information is used to investigate your issue, reply and follow up, and is kept for as long as needed for those purposes.',
-          ],
-          links: [supportLink, { label: 'Google Privacy Policy', href: `${googlePrivacy}?hl=en` }],
-        },
-        {
-          title: 'Privacy questions and requests',
-          paragraphs: [
-            'Email Sander Voskuilen to ask what personal information he holds about you or to request correction or deletion. Depending on the applicable law, you may also have rights to object, restrict processing, receive a copy of your data or lodge a complaint with your local data protection authority.',
-          ],
-          links: [supportLink, { label: 'Dutch Data Protection Authority', href: dutchPrivacyAuthority }],
         },
       ],
     },
     support: {
       title: 'Tobi Do Support',
-      intro: 'Get help with Tobi Do on iPhone, iPad and Mac. For direct support, email Sander Voskuilen.',
+      intro: 'Help with Tobi Do on iPhone, iPad and Mac.',
       sections: [
-        {
-          title: 'Get in touch',
-          paragraphs: [
-            'Include your device, operating system, Tobi Do version and what you were trying to do. If you send a screenshot, remove any private task details first.',
-          ],
-          links: [supportLink],
-        },
         {
           title: 'Set up Quick Add and Quick View',
           paragraphs: [
@@ -101,9 +83,9 @@ export const legalCopy = {
           ],
         },
         {
-          title: 'Request access to or deletion of data',
+          title: 'Technical support',
           paragraphs: [
-            'Use Tobi Do to delete tasks and lists you own. For a privacy request involving information you’ve sent to support, email Sander Voskuilen using the address below.',
+            'Technical support messages go to Sander Voskuilen’s Gmail inbox. He uses and keeps them as needed to answer and follow up on technical questions.',
           ],
           links: [supportLink],
         },
@@ -113,20 +95,20 @@ export const legalCopy = {
   nl: {
     privacy: {
       title: 'Privacyverklaring Tobi Do',
-      intro: 'Deze verklaring geldt voor Tobi Do op iPhone, iPad en Mac, deze website en de browserdemo. Sander Voskuilen ontwikkelt Tobi Do en behandelt supportvragen en privacyverzoeken. Ingangsdatum 6 december 2026.',
+      intro: 'Deze verklaring geldt voor Tobi Do op iPhone, iPad en Mac en voor deze website. Sander Voskuilen ontwikkelt Tobi Do. Ingangsdatum 6 december 2026.',
       sections: [
         {
           title: 'Wat de app bewaart',
           paragraphs: [
-            'Tobi Do bewaart de werkruimte die je maakt of bewerkt op je apparaat. Dat omvat lijsten, mappen, taken en subtaken, notities, links, bijlagen, sjablonen, datums, prioriteiten en instellingen voor weergaven en herinneringen. De app gebruikt die gegevens om je werk te tonen en te ordenen en om de ingestelde herinneringen te plannen.',
+            'Tobi Do bewaart de werkruimte die je maakt of bewerkt op je apparaat. Dat omvat lijsten, mappen, secties, taken en subtaken, beschrijvingen, labels, links, bijlagen, sjablonen, datums, prioriteiten en instellingen voor weergaven en herinneringen. De app gebruikt die gegevens om je werk te ordenen en je herinneringen te plannen.',
             'Je kunt lokaal met taken werken zonder Tobi Do-account. De app gebruikt geen advertentie- of analysetrackers. Tobi Do heeft geen eigen server voor je werkruimte.',
           ],
         },
         {
           title: 'Synchroniseren en delen via iCloud',
           paragraphs: [
-            'Als iCloud beschikbaar is en je Tobi Do toegang geeft, synchroniseert Apple CloudKit de gegevens die daarvoor in aanmerking komen tussen apparaten met dezelfde Apple Account. Apple bewaart deze gegevens in de privé CloudKit-database die bij je account hoort. De ontwikkelaar heeft via CloudKit geen reguliere toegang tot je privéwerkruimte.',
-            'Als je een lijst deelt, maakt Apple CloudKit de gedeelde inhoud, waaronder taken, notities en bijlagen, toegankelijk voor deelnemers volgens hun rechten. Apple verwerkt hiervoor uitnodigingen en deelnemersgegevens. Deelnemers met bewerkrechten kunnen gedeelde inhoud wijzigen. Die wijzigingen worden ook bij de andere deelnemers gesynchroniseerd.',
+            'Als iCloud beschikbaar is en je Tobi Do toegang geeft, synchroniseert Apple CloudKit de gegevens die daarvoor in aanmerking komen tussen apparaten met dezelfde Apple Account. Apple bewaart die gegevens in de privédatabase van CloudKit die bij je account hoort. De ontwikkelaar heeft geen toegang tot je werkruimte, waaronder je taken, lijsten, notities en bijlagen, en kan die inhoud niet opvragen, verstrekken of namens jou verwijderen.',
+            'Als je kiest om een lijst te delen, maakt CloudKit de inhoud toegankelijk voor de deelnemers die je uitnodigt. Jij bepaalt hun toegangsrechten. Wijzigingen van deelnemers met bewerkrechten worden met de anderen gesynchroniseerd.',
           ],
           links: [{ label: 'Privacybeleid van Apple', href: 'https://www.apple.com/legal/privacy/nl/' }, appleSync.nl],
         },
@@ -146,44 +128,28 @@ export const legalCopy = {
           links: [appleSync.nl],
         },
         {
-          title: 'Website en browserdemo',
+          title: 'Gegevens bij technische ondersteuning',
           paragraphs: [
-            'Je kunt met een lege werkruimte starten of de voorbeeldwerkruimte openen. Je hoeft niet in te loggen. Wijzigingen blijven in het geheugen van de geopende pagina en verdwijnen als je de pagina vernieuwt of sluit. De demo heeft geen verbinding met je werkruimte in de app of je Apple Account.',
+            'Bij contact over technische ondersteuning worden de gegevens in je bericht en de gegevens die nodig zijn om te antwoorden gebruikt en bewaard zolang dat voor de ondersteuning nodig is.',
+          ],
+        },
+        {
+          title: 'Hosting van de website',
+          paragraphs: [
             'Deze website gebruikt geen advertentie- of analysetrackers. GitHub Pages host de site en registreert IP-adressen van bezoekers voor beveiligingsdoeleinden. In het privacybeleid van GitHub lees je hoe GitHub daarmee omgaat.',
           ],
           links: [{ label: 'GitHub Pages en bezoekersgegevens', href: githubPages }, { label: 'Privacybeleid van GitHub', href: githubPrivacy }],
-        },
-        {
-          title: 'Support via e-mail',
-          paragraphs: [
-            'Als je een supportvraag mailt, ontvangt Sander Voskuilen via Gmail je e-mailadres en de informatie, schermafbeeldingen of bijlagen die je zelf meestuurt. Die gegevens worden gebruikt om je vraag te onderzoeken, te beantwoorden en op te volgen. Ze worden bewaard zolang dat daarvoor nodig is.',
-          ],
-          links: [supportLink, { label: 'Privacybeleid van Google', href: `${googlePrivacy}?hl=nl` }],
-        },
-        {
-          title: 'Privacyvragen en verzoeken',
-          paragraphs: [
-            'Mail Sander Voskuilen als je wilt weten welke persoonsgegevens hij over je bewaart, of als je die wilt laten corrigeren of verwijderen. Afhankelijk van de toepasselijke wetgeving kun je ook bezwaar maken, de verwerking laten beperken, een kopie van je gegevens opvragen of een klacht indienen bij je toezichthouder.',
-          ],
-          links: [supportLink, { label: 'Autoriteit Persoonsgegevens', href: dutchPrivacyAuthority }],
         },
       ],
     },
     support: {
       title: 'Tobi Do Support',
-      intro: 'Hulp bij Tobi Do op iPhone, iPad en Mac. Voor persoonlijke hulp kun je Sander Voskuilen mailen.',
+      intro: 'Hulp bij Tobi Do op iPhone, iPad en Mac.',
       sections: [
         {
-          title: 'Neem contact op',
+          title: 'Snel toevoegen en Snel bekijken instellen',
           paragraphs: [
-            'Vermeld welk apparaat, besturingssysteem en welke versie van Tobi Do je gebruikt, en beschrijf wat je probeerde te doen. Als je een schermafbeelding meestuurt, maak privégegevens dan eerst onleesbaar.',
-          ],
-          links: [supportLink],
-        },
-        {
-          title: 'Quick Add en Quick View instellen',
-          paragraphs: [
-            'Schakel Quick Add en Quick View in via de instellingen van Tobi Do op de Mac. Standaard voeg je een taak toe met Control–Option–Spatie en open je Quick View met Control–Option–V. Je kunt beide sneltoetsen aanpassen.',
+            'Schakel Snel toevoegen en Snel bekijken in via de instellingen van Tobi Do op de Mac. Standaard voeg je een taak toe met Control–Option–Spatie en open je Snel bekijken met Control–Option–V. Je kunt beide sneltoetsen aanpassen.',
           ],
         },
         {
@@ -201,9 +167,9 @@ export const legalCopy = {
           ],
         },
         {
-          title: 'Gegevens opvragen of verwijderen',
+          title: 'Technische ondersteuning',
           paragraphs: [
-            'Je kunt taken en lijsten waarvan jij de eigenaar bent in Tobi Do verwijderen. Voor een privacyverzoek over gegevens die je naar support hebt gestuurd, mail je Sander Voskuilen via het onderstaande adres.',
+            'Berichten voor technische ondersteuning komen binnen bij Sander Voskuilen via Gmail. Hij gebruikt en bewaart ze zolang dat nodig is om technische vragen te beantwoorden en op te volgen.',
           ],
           links: [supportLink],
         },

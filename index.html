@@ -3,116 +3,564 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tobi Do — Tasks at your fingertips</title>
-  <meta name="description" content="A keyboard-first task planner for iPhone, iPad and Mac. Try Quick Add, a Kanban board, labels and more in the interactive demo.">
-  <meta name="theme-color" content="#f5f3ed">
+  <title>Tobi Do · Tasks at your fingertips</title>
+  <meta name="description" content="A keyboard-first task planner for iPhone, iPad and Mac. Capture ideas in seconds, organize your work and keep lists in sync with iCloud.">
+  <meta name="theme-color" content="#fcf7ed">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Tobi Do — Tasks at your fingertips">
-  <meta property="og:description" content="A keyboard-first task planner for iPhone, iPad and Mac. Try Quick Add, a Kanban board, labels and more in the interactive demo.">
+  <meta property="og:title" content="Tobi Do · Tasks at your fingertips">
+  <meta property="og:description" content="A keyboard-first task planner for iPhone, iPad and Mac. Capture ideas in seconds, organize your work and keep lists in sync with iCloud.">
   <meta property="og:url" content="https://sandervkn-git.github.io/tobido/">
-  <meta property="og:image" content="https://sandervkn-git.github.io/tobido/assets/mac-workspace.webp?v=186">
+  <meta property="og:image" content="https://sandervkn-git.github.io/tobido/assets/screenshots/en/platform-mac.webp">
   <link rel="canonical" href="https://sandervkn-git.github.io/tobido/">
   <link rel="alternate" hreflang="en" href="https://sandervkn-git.github.io/tobido/">
   <link rel="alternate" hreflang="nl" href="https://sandervkn-git.github.io/tobido/nl/">
   <link rel="alternate" hreflang="x-default" href="https://sandervkn-git.github.io/tobido/">
-  <link rel="icon" type="image/png" href="assets/app-icon.png?v=186">
-  <link rel="apple-touch-icon" href="assets/app-icon.png?v=186">
-  <link rel="stylesheet" href="site.css?v=186">
-  <link rel="stylesheet" href="demo.css?v=first-run-186">
-  <link rel="stylesheet" href="demo-onboarding.css?v=first-run-186">
-  <script type="module" src="demo.mjs?v=first-run-186"></script>
+  <link rel="icon" type="image/png" href="assets/app-icon.png?v=994c11d887">
+  <link rel="apple-touch-icon" href="assets/app-icon.png?v=994c11d887">
+  <link rel="stylesheet" href="site.css?v=ac768aed2a">
+  <script type="module" src="showcase.mjs?v=06f863c3c9"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell site-nav">
-      <a class="brand" href="./"><img src="assets/app-icon.png?v=186" width="31" height="31" alt="">Tobi Do</a>
+      <a class="brand" href="./"><img src="assets/app-icon.png?v=994c11d887" width="38" height="38" alt="">Tobi Do</a>
       <nav class="site-links" aria-label="Main navigation">
+        <a href="./#screenshots">In the app</a>
         <a href="./#features">Features</a>
-        <a href="./#screenshots">Screenshots</a>
-        <a href="./#demo">Demo</a>
       </nav>
       <a class="language" href="nl/" hreflang="nl" lang="nl" aria-label="Bekijk de site in het Nederlands">Nederlands</a>
     </div>
   </header>
-  <main id="main">
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="platform"><span></span>For iPhone, iPad &amp; Mac</p>
-        <h1 id="hero-title">A clear day starts<br><em>with a keystroke.</em></h1>
-        <p class="hero-lead">Tobi Do is a keyboard-first task planner. Capture a thought, see what’s due, and move work forward without reaching for the mouse.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#demo">Try the demo</a><a class="button button-outline" href="#screenshots">See the app</a></div>
+  <main id="main" tabindex="-1"><section class="shell hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="platform">For iPhone, iPad and Mac</p>
+      <h1 id="hero-title">A clear day starts<em>with a keystroke.</em></h1>
+      <p class="hero-lead">Capture a thought, see what’s due and move your work forward. Tobi Do keeps everyday tasks within reach of your keyboard.</p>
+      <a class="button" href="#screenshots">See the app <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-photo">
+        <a class="photo-link" href="assets/screenshots/en/platform-mac.webp" aria-label="Enlarge screenshot · The Tobi Do workspace on Mac with a sidebar and a task list">
+    <img src="assets/screenshots/en/platform-mac.webp" width="1280" height="800" alt="The Tobi Do workspace on Mac with a sidebar and a task list" fetchpriority="high" decoding="async">
+
+  </a>
       </div>
-      <figure class="hero-preview">
-        <div class="hero-image"><img src="assets/mac-workspace.webp?v=186" alt="Tobi Do on Mac showing a pinned work list, its sections, and due dates" width="1280" height="800" fetchpriority="high" decoding="async"></div>
-        <figcaption class="hero-keys" aria-label="Customizable shortcuts on Mac">
-          <span><kbd>⌃</kbd><kbd>⌥</kbd><kbd class="key-space">Space</kbd><b>Quick Add</b></span>
-          <span><kbd>⌃</kbd><kbd>⌥</kbd><kbd>V</kbd><b>Quick View</b></span>
-        </figcaption>
-      </figure>
-    </section>
-    <section class="demo-section" id="demo" tabindex="-1" aria-labelledby="demo-title">
-      <div class="shell">
-        <div class="section-intro">
-          <h2 id="demo-title">Start with your first list.</h2>
-          <p>Follow the app’s first launch and create a task. Open the example workspace to try columns, labels and Mac shortcuts.</p>
+      <ul class="shortcut-strip" aria-label="Customizable shortcuts on Mac">
+        <li><span class="keys"><kbd><span aria-hidden="true">⌃</span><span class="sr-only">Control</span></kbd><kbd><span aria-hidden="true">⌥</span><span class="sr-only">Option</span></kbd><kbd>Space</kbd></span><span>Quick Add</span></li>
+        <li><span class="keys"><kbd><span aria-hidden="true">⌃</span><span class="sr-only">Control</span></kbd><kbd><span aria-hidden="true">⌥</span><span class="sr-only">Option</span></kbd><kbd>V</kbd></span><span>Quick View</span></li>
+      </ul>
+    </div>
+  </section><section class="shell showcase" id="screenshots" aria-labelledby="showcase-title">
+    <h2 id="showcase-title">A closer look.</h2>
+    <div class="carousel" data-carousel role="region" aria-label="Feature slideshow">
+      <div id="showcase-panels" class="carousel-panels">
+        <article class="slide" id="slide-quick-access" data-slide aria-labelledby="slide-title-quick-access">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-quick-access">Quick Add and Quick View</h3>
+              <p>Use customizable shortcuts on Mac to add a task or see what’s due while working in another app.</p>
+            </div>
+            <div class="slide-image slide-image-capture">
+              <a class="photo-link" href="assets/screenshots/en/quick-add.webp" aria-label="Enlarge screenshot · Quick Add with the new task fields">
+    <img src="assets/screenshots/en/quick-add.webp" width="640" height="444" alt="Quick Add with the new task fields" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-keyboard" data-slide hidden aria-labelledby="slide-title-keyboard">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-keyboard">Keyboard-first</h3>
+              <p>Navigate tasks, open details and mark tasks complete with your keyboard.</p>
+            </div>
+            <div class="slide-image slide-image-capture">
+              <a class="photo-link" href="assets/screenshots/en/keyboard.webp" aria-label="Enlarge screenshot · Tobi Do keyboard shortcuts on Mac">
+    <img src="assets/screenshots/en/keyboard.webp" width="560" height="768" alt="Tobi Do keyboard shortcuts on Mac" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-due-dates" data-slide hidden aria-labelledby="slide-title-due-dates">
+            <div class="slide-copy">
+              <p class="slide-platform">iPhone</p>
+              <h3 id="slide-title-due-dates">Due dates and reminders</h3>
+              <p>Give a task a deadline and add a reminder to get a notification when you need it.</p>
+            </div>
+            <div class="slide-image slide-image-capture">
+              <a class="photo-link" href="assets/screenshots/en/due-date-detail.webp" aria-label="Enlarge screenshot · The date and reminder on a task">
+    <img src="assets/screenshots/en/due-date-detail.webp" width="1206" height="2622" alt="The date and reminder on a task" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-attachments" data-slide hidden aria-labelledby="slide-title-attachments">
+            <div class="slide-copy">
+              <p class="slide-platform">iPad</p>
+              <h3 id="slide-title-attachments">Attachments</h3>
+              <p>Add a file or image to a task so the material you need is right where the work is.</p>
+            </div>
+            <div class="slide-image slide-image-capture">
+              <a class="photo-link" href="assets/screenshots/en/attachments-ios.webp" aria-label="Enlarge screenshot · A task with an attached example PDF">
+    <img src="assets/screenshots/en/attachments-ios.webp" width="1900" height="1425" alt="A task with an attached example PDF" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-descriptions" data-slide hidden aria-labelledby="slide-title-descriptions">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-descriptions">Formatted descriptions</h3>
+              <p>Make task notes easier to scan with bold text, lists and other formatting.</p>
+            </div>
+            <div class="slide-image slide-image-capture">
+              <a class="photo-link" href="assets/screenshots/en/formatting.webp" aria-label="Enlarge screenshot · Formatted task notes and the formatting toolbar">
+    <img src="assets/screenshots/en/formatting.webp" width="900" height="450" alt="Formatted task notes and the formatting toolbar" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-views" data-slide hidden aria-labelledby="slide-title-views">
+            <div class="slide-copy">
+              <p class="slide-platform">iPad</p>
+              <h3 id="slide-title-views">Kanban and list view</h3>
+              <p>See tasks lined up in a list or move them between columns on a Kanban board.</p>
+            </div>
+            <div class="slide-image slide-image-organize">
+              <a class="photo-link" href="assets/screenshots/en/kanban-view.webp" aria-label="Enlarge screenshot · Tasks arranged in Kanban columns">
+    <img src="assets/screenshots/en/kanban-view.webp" width="1900" height="1425" alt="Tasks arranged in Kanban columns" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-templates" data-slide hidden aria-labelledby="slide-title-templates">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-templates">List templates</h3>
+              <p>Save the structure of a list as a template and start a new list from it whenever you need it.</p>
+            </div>
+            <div class="slide-image slide-image-organize">
+              <a class="photo-link" href="assets/screenshots/en/templates.webp" aria-label="Enlarge screenshot · The list template editor">
+    <img src="assets/screenshots/en/templates.webp" width="900" height="450" alt="The list template editor" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-folders" data-slide hidden aria-labelledby="slide-title-folders">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-folders">Folders</h3>
+              <p>Keep related lists together in a folder and open them from the sidebar.</p>
+            </div>
+            <div class="slide-image slide-image-organize">
+              <a class="photo-link" href="assets/screenshots/en/folders.webp" aria-label="Enlarge screenshot · An expanded folder with lists in the sidebar">
+    <img src="assets/screenshots/en/folders.webp" width="1248" height="717" alt="An expanded folder with lists in the sidebar" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-pins" data-slide hidden aria-labelledby="slide-title-pins">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-pins">Pinned lists</h3>
+              <p>Pin the lists you use most to keep them in easy reach.</p>
+            </div>
+            <div class="slide-image slide-image-organize">
+              <a class="photo-link" href="assets/screenshots/en/pinned.webp" aria-label="Enlarge screenshot · A set of pinned lists">
+    <img src="assets/screenshots/en/pinned.webp" width="1253" height="717" alt="A set of pinned lists" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-dividers" data-slide hidden aria-labelledby="slide-title-dividers">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-dividers">Dividers</h3>
+              <p>Add a divider between groups of tasks in list view or in a Kanban column.</p>
+            </div>
+            <div class="slide-image slide-image-organize">
+              <a class="photo-link" href="assets/screenshots/en/list-divider.webp" aria-label="Enlarge screenshot · A divider between tasks in list view">
+    <img src="assets/screenshots/en/list-divider.webp" width="1377" height="717" alt="A divider between tasks in list view" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-sections" data-slide hidden aria-labelledby="slide-title-sections">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-sections">List sections</h3>
+              <p>Group related tasks under section headings to make a long list easier to scan.</p>
+            </div>
+            <div class="slide-image slide-image-organize">
+              <a class="photo-link" href="assets/screenshots/en/list-sections.webp" aria-label="Enlarge screenshot · Tasks under separate section headings">
+    <img src="assets/screenshots/en/list-sections.webp" width="1248" height="717" alt="Tasks under separate section headings" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-sort" data-slide hidden aria-labelledby="slide-title-sort">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-sort">Sort tasks</h3>
+              <p>Sort the tasks in a list by priority, due date, title or label.</p>
+            </div>
+            <div class="slide-image slide-image-act">
+              <a class="photo-link" href="assets/screenshots/en/sorting.webp" aria-label="Enlarge screenshot · The task sorting menu">
+    <img src="assets/screenshots/en/sorting.webp" width="1248" height="740" alt="The task sorting menu" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-bulk-move" data-slide hidden aria-labelledby="slide-title-bulk-move">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-bulk-move">Move tasks in bulk</h3>
+              <p>Select several tasks and move them to a different list or section in one step.</p>
+            </div>
+            <div class="slide-image slide-image-act">
+              <a class="photo-link" href="assets/screenshots/en/bulk-move.webp" aria-label="Enlarge screenshot · Multiple tasks selected for moving">
+    <img src="assets/screenshots/en/bulk-move.webp" width="1248" height="717" alt="Multiple tasks selected for moving" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-labels" data-slide hidden aria-labelledby="slide-title-labels">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-labels">Labels</h3>
+              <p>Give tasks color-coded labels so you can spot related work at a glance.</p>
+            </div>
+            <div class="slide-image slide-image-act">
+              <a class="photo-link" href="assets/screenshots/en/labels.webp" aria-label="Enlarge screenshot · Color-coded task labels in Tobi Do">
+    <img src="assets/screenshots/en/labels.webp" width="900" height="450" alt="Color-coded task labels in Tobi Do" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-filters" data-slide hidden aria-labelledby="slide-title-filters">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-filters">Filters and smart lists</h3>
+              <p>Filter a list by label, deadline or priority. Save recurring combinations in a smart list.</p>
+            </div>
+            <div class="slide-image slide-image-act">
+              <a class="photo-link" href="assets/screenshots/en/filters.webp" aria-label="Enlarge screenshot · Active filters and matching tasks in a list">
+    <img src="assets/screenshots/en/filters.webp" width="1248" height="717" alt="Active filters and matching tasks in a list" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-devices" data-slide hidden aria-labelledby="slide-title-devices">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-devices">iPhone, iPad and Mac</h3>
+              <p>Use Tobi Do at your desk, with your iPad or on your phone.</p>
+            </div>
+            <div class="slide-image slide-image-connect">
+              <a class="photo-link" href="assets/screenshots/en/platform-mac.webp" aria-label="Enlarge screenshot · The Tobi Do workspace on Mac">
+    <img src="assets/screenshots/en/platform-mac.webp" width="1280" height="800" alt="The Tobi Do workspace on Mac" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-sync" data-slide hidden aria-labelledby="slide-title-sync">
+            <div class="slide-copy">
+              <p class="slide-platform">iPad</p>
+              <h3 id="slide-title-sync">iCloud sync</h3>
+              <p>Keep your lists and tasks in sync across devices using your own Apple Account.</p>
+            </div>
+            <div class="slide-image slide-image-connect">
+              <a class="photo-link" href="assets/screenshots/en/icloud.webp" aria-label="Enlarge screenshot · iCloud sync settings in Tobi Do">
+    <img src="assets/screenshots/en/icloud.webp" width="1900" height="1425" alt="iCloud sync settings in Tobi Do" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article><article class="slide" id="slide-sharing" data-slide hidden aria-labelledby="slide-title-sharing">
+            <div class="slide-copy">
+              <p class="slide-platform">Mac</p>
+              <h3 id="slide-title-sharing">Shared lists</h3>
+              <p>Invite others to a list through iCloud. Choose who can view or edit it and keep changes in sync among participants.</p>
+            </div>
+            <div class="slide-image slide-image-connect">
+              <a class="photo-link" href="assets/screenshots/en/sharing.webp" aria-label="Enlarge screenshot · A shared list with participants and their permissions">
+    <img src="assets/screenshots/en/sharing.webp" width="350" height="305" alt="A shared list with participants and their permissions" loading="lazy" decoding="async">
+
+  </a>
+            </div>
+          </article>
+      </div>
+      <div class="carousel-controls" data-carousel-controls hidden>
+        <button class="carousel-arrow arrow-previous" type="button" data-previous aria-controls="showcase-panels" aria-label="Previous feature"><span aria-hidden="true"></span></button>
+        <div class="carousel-dots" role="group" aria-label="Choose a feature">
+          <button type="button" class="carousel-dot" data-dot aria-controls="slide-quick-access" aria-label="1 of 18 · Quick Add and Quick View" aria-current="true"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-keyboard" aria-label="2 of 18 · Keyboard-first" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-due-dates" aria-label="3 of 18 · Due dates and reminders" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-attachments" aria-label="4 of 18 · Attachments" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-descriptions" aria-label="5 of 18 · Formatted descriptions" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-views" aria-label="6 of 18 · Kanban and list view" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-templates" aria-label="7 of 18 · List templates" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-folders" aria-label="8 of 18 · Folders" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-pins" aria-label="9 of 18 · Pinned lists" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-dividers" aria-label="10 of 18 · Dividers" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-sections" aria-label="11 of 18 · List sections" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-sort" aria-label="12 of 18 · Sort tasks" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-bulk-move" aria-label="13 of 18 · Move tasks in bulk" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-labels" aria-label="14 of 18 · Labels" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-filters" aria-label="15 of 18 · Filters and smart lists" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-devices" aria-label="16 of 18 · iPhone, iPad and Mac" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-sync" aria-label="17 of 18 · iCloud sync" tabindex="-1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" data-dot aria-controls="slide-sharing" aria-label="18 of 18 · Shared lists" tabindex="-1"><span aria-hidden="true"></span></button>
         </div>
-        <div class="demo-shell" id="tobi-demo"></div>
-        <noscript><p>Turn on JavaScript to use the demo.</p></noscript>
+        <button class="carousel-arrow arrow-next" type="button" data-next aria-controls="showcase-panels" aria-label="Next feature"><span aria-hidden="true"></span></button>
+        <p class="sr-only" data-slide-status role="status" aria-atomic="true"></p>
       </div>
-    </section>
-    <section class="shell feature-section" id="features" aria-labelledby="feature-title">
-      <h2 id="feature-title">From first thought to done.</h2>
-      <div class="feature-list">
-        <article class="feature-row">
-          <span class="feature-category"><i class="feature-mark"></i>Capture</span>
-          <h3>Stay with what you’re doing.</h3><p>Open Quick Add or Quick View from another Mac app with a customizable shortcut. Move through tasks, open details and mark items done from the keyboard.</p>
-        </article><article class="feature-row">
-          <span class="feature-category"><i class="feature-mark"></i>Organize</span>
-          <h3>Give the work a shape.</h3><p>Switch between a list and a Kanban board. Group lists in folders, pin the ones you reach for, and organize tasks with sections and dividers. Save a setup as a reusable list template.</p>
-        </article><article class="feature-row">
-          <span class="feature-category"><i class="feature-mark"></i>Find and act</span>
-          <h3>See what matters today.</h3><p>Combine labels and due-date filters in smart lists. Sort tasks by priority, due date, title or label. Select several tasks and move them together.</p>
-        </article><article class="feature-row">
-          <span class="feature-category"><i class="feature-mark"></i>Follow through</span>
-          <h3>Keep the details close.</h3><p>Add a due date and reminder, format a task’s notes, and attach the file you’ll need. Share a list through iCloud and choose who can view or edit it.</p>
+    </div>
+  </section><section class="shell feature-section" id="features" aria-labelledby="feature-title">
+    <h2 id="feature-title">Explore every feature.</h2>
+    <div class="features">
+      <article class="feature-card group-capture" id="feature-quick-access" aria-labelledby="feature-title-quick-access">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/quick-add.webp" aria-label="Enlarge screenshot · Quick Add with the new task fields">
+    <img src="assets/screenshots/en/quick-add.webp" width="640" height="444" alt="Quick Add with the new task fields" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Capture</p>
+            <h3 id="feature-title-quick-access">Quick Add and Quick View</h3>
+            <p>Use customizable shortcuts on Mac to add a task or see what’s due while working in another app.</p>
+            <ul class="card-extras"><li><a class="photo-link photo-link-captioned" href="assets/screenshots/en/quick-view.webp" aria-label="Quick View · Enlarge screenshot · Quick View with tasks for today">
+    <img src="assets/screenshots/en/quick-view.webp" width="1280" height="800" alt="Quick View with tasks for today" loading="lazy" decoding="async">
+    <span>Quick View</span>
+  </a></li></ul>
+          </div>
+        </article><article class="feature-card group-capture" id="feature-keyboard" aria-labelledby="feature-title-keyboard">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/keyboard.webp" aria-label="Enlarge screenshot · Tobi Do keyboard shortcuts on Mac">
+    <img src="assets/screenshots/en/keyboard.webp" width="560" height="768" alt="Tobi Do keyboard shortcuts on Mac" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Capture</p>
+            <h3 id="feature-title-keyboard">Keyboard-first</h3>
+            <p>Navigate tasks, open details and mark tasks complete with your keyboard.</p>
+
+          </div>
+        </article><article class="feature-card group-capture" id="feature-due-dates" aria-labelledby="feature-title-due-dates">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/due-date-detail.webp" aria-label="Enlarge screenshot · The date and reminder on a task">
+    <img src="assets/screenshots/en/due-date-detail.webp" width="1206" height="2622" alt="The date and reminder on a task" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">iPhone</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Capture</p>
+            <h3 id="feature-title-due-dates">Due dates and reminders</h3>
+            <p>Give a task a deadline and add a reminder to get a notification when you need it.</p>
+            <ul class="card-extras"><li><a class="photo-link photo-link-captioned" href="assets/screenshots/en/due-reminders.webp" aria-label="Reminder options · Enlarge screenshot · The reminder time menu">
+    <img src="assets/screenshots/en/due-reminders.webp" width="1206" height="2622" alt="The reminder time menu" loading="lazy" decoding="async">
+    <span>Reminder options</span>
+  </a></li></ul>
+          </div>
+        </article><article class="feature-card group-capture" id="feature-attachments" aria-labelledby="feature-title-attachments">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/attachments-ios.webp" aria-label="Enlarge screenshot · A task with an attached example PDF">
+    <img src="assets/screenshots/en/attachments-ios.webp" width="1900" height="1425" alt="A task with an attached example PDF" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">iPad</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Capture</p>
+            <h3 id="feature-title-attachments">Attachments</h3>
+            <p>Add a file or image to a task so the material you need is right where the work is.</p>
+
+          </div>
+        </article><article class="feature-card group-capture" id="feature-descriptions" aria-labelledby="feature-title-descriptions">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/formatting.webp" aria-label="Enlarge screenshot · Formatted task notes and the formatting toolbar">
+    <img src="assets/screenshots/en/formatting.webp" width="900" height="450" alt="Formatted task notes and the formatting toolbar" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Capture</p>
+            <h3 id="feature-title-descriptions">Formatted descriptions</h3>
+            <p>Make task notes easier to scan with bold text, lists and other formatting.</p>
+
+          </div>
+        </article><article class="feature-card group-organize" id="feature-views" aria-labelledby="feature-title-views">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/kanban-view.webp" aria-label="Enlarge screenshot · Tasks arranged in Kanban columns">
+    <img src="assets/screenshots/en/kanban-view.webp" width="1900" height="1425" alt="Tasks arranged in Kanban columns" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">iPad</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Organize</p>
+            <h3 id="feature-title-views">Kanban and list view</h3>
+            <p>See tasks lined up in a list or move them between columns on a Kanban board.</p>
+            <ul class="card-extras"><li><a class="photo-link photo-link-captioned" href="assets/screenshots/en/list-view.webp" aria-label="List view · Enlarge screenshot · Tasks in list view">
+    <img src="assets/screenshots/en/list-view.webp" width="1900" height="1425" alt="Tasks in list view" loading="lazy" decoding="async">
+    <span>List view</span>
+  </a></li></ul>
+          </div>
+        </article><article class="feature-card group-organize" id="feature-templates" aria-labelledby="feature-title-templates">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/templates.webp" aria-label="Enlarge screenshot · The list template editor">
+    <img src="assets/screenshots/en/templates.webp" width="900" height="450" alt="The list template editor" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Organize</p>
+            <h3 id="feature-title-templates">List templates</h3>
+            <p>Save the structure of a list as a template and start a new list from it whenever you need it.</p>
+
+          </div>
+        </article><article class="feature-card group-organize" id="feature-folders" aria-labelledby="feature-title-folders">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/folders.webp" aria-label="Enlarge screenshot · An expanded folder with lists in the sidebar">
+    <img src="assets/screenshots/en/folders.webp" width="1248" height="717" alt="An expanded folder with lists in the sidebar" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Organize</p>
+            <h3 id="feature-title-folders">Folders</h3>
+            <p>Keep related lists together in a folder and open them from the sidebar.</p>
+
+          </div>
+        </article><article class="feature-card group-organize" id="feature-pins" aria-labelledby="feature-title-pins">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/pinned.webp" aria-label="Enlarge screenshot · A set of pinned lists">
+    <img src="assets/screenshots/en/pinned.webp" width="1253" height="717" alt="A set of pinned lists" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Organize</p>
+            <h3 id="feature-title-pins">Pinned lists</h3>
+            <p>Pin the lists you use most to keep them in easy reach.</p>
+
+          </div>
+        </article><article class="feature-card group-organize" id="feature-dividers" aria-labelledby="feature-title-dividers">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/list-divider.webp" aria-label="Enlarge screenshot · A divider between tasks in list view">
+    <img src="assets/screenshots/en/list-divider.webp" width="1377" height="717" alt="A divider between tasks in list view" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Organize</p>
+            <h3 id="feature-title-dividers">Dividers</h3>
+            <p>Add a divider between groups of tasks in list view or in a Kanban column.</p>
+            <ul class="card-extras"><li><a class="photo-link photo-link-captioned" href="assets/screenshots/en/board-divider.webp" aria-label="Kanban · Enlarge screenshot · A divider in a Kanban column">
+    <img src="assets/screenshots/en/board-divider.webp" width="1900" height="1425" alt="A divider in a Kanban column" loading="lazy" decoding="async">
+    <span>Kanban</span>
+  </a></li></ul>
+          </div>
+        </article><article class="feature-card group-organize" id="feature-sections" aria-labelledby="feature-title-sections">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/list-sections.webp" aria-label="Enlarge screenshot · Tasks under separate section headings">
+    <img src="assets/screenshots/en/list-sections.webp" width="1248" height="717" alt="Tasks under separate section headings" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Organize</p>
+            <h3 id="feature-title-sections">List sections</h3>
+            <p>Group related tasks under section headings to make a long list easier to scan.</p>
+
+          </div>
+        </article><article class="feature-card group-act" id="feature-sort" aria-labelledby="feature-title-sort">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/sorting.webp" aria-label="Enlarge screenshot · The task sorting menu">
+    <img src="assets/screenshots/en/sorting.webp" width="1248" height="740" alt="The task sorting menu" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Find and update</p>
+            <h3 id="feature-title-sort">Sort tasks</h3>
+            <p>Sort the tasks in a list by priority, due date, title or label.</p>
+
+          </div>
+        </article><article class="feature-card group-act" id="feature-bulk-move" aria-labelledby="feature-title-bulk-move">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/bulk-move.webp" aria-label="Enlarge screenshot · Multiple tasks selected for moving">
+    <img src="assets/screenshots/en/bulk-move.webp" width="1248" height="717" alt="Multiple tasks selected for moving" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Find and update</p>
+            <h3 id="feature-title-bulk-move">Move tasks in bulk</h3>
+            <p>Select several tasks and move them to a different list or section in one step.</p>
+
+          </div>
+        </article><article class="feature-card group-act" id="feature-labels" aria-labelledby="feature-title-labels">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/labels.webp" aria-label="Enlarge screenshot · Color-coded task labels in Tobi Do">
+    <img src="assets/screenshots/en/labels.webp" width="900" height="450" alt="Color-coded task labels in Tobi Do" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Find and update</p>
+            <h3 id="feature-title-labels">Labels</h3>
+            <p>Give tasks color-coded labels so you can spot related work at a glance.</p>
+
+          </div>
+        </article><article class="feature-card group-act" id="feature-filters" aria-labelledby="feature-title-filters">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/filters.webp" aria-label="Enlarge screenshot · Active filters and matching tasks in a list">
+    <img src="assets/screenshots/en/filters.webp" width="1248" height="717" alt="Active filters and matching tasks in a list" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Find and update</p>
+            <h3 id="feature-title-filters">Filters and smart lists</h3>
+            <p>Filter a list by label, deadline or priority. Save recurring combinations in a smart list.</p>
+
+          </div>
+        </article><article class="feature-card group-connect" id="feature-devices" aria-labelledby="feature-title-devices">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/platform-mac.webp" aria-label="Enlarge screenshot · The Tobi Do workspace on Mac">
+    <img src="assets/screenshots/en/platform-mac.webp" width="1280" height="800" alt="The Tobi Do workspace on Mac" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Devices and sharing</p>
+            <h3 id="feature-title-devices">iPhone, iPad and Mac</h3>
+            <p>Use Tobi Do at your desk, with your iPad or on your phone.</p>
+            <ul class="card-extras"><li><a class="photo-link photo-link-captioned" href="assets/screenshots/en/platform-iphone.webp" aria-label="iPhone · Enlarge screenshot · A task list in Tobi Do on iPhone">
+    <img src="assets/screenshots/en/platform-iphone.webp" width="1206" height="2622" alt="A task list in Tobi Do on iPhone" loading="lazy" decoding="async">
+    <span>iPhone</span>
+  </a></li><li><a class="photo-link photo-link-captioned" href="assets/screenshots/en/platform-ipad.webp" aria-label="iPad · Enlarge screenshot · A project in Tobi Do on iPad">
+    <img src="assets/screenshots/en/platform-ipad.webp" width="1900" height="1425" alt="A project in Tobi Do on iPad" loading="lazy" decoding="async">
+    <span>iPad</span>
+  </a></li></ul>
+          </div>
+        </article><article class="feature-card group-connect" id="feature-sync" aria-labelledby="feature-title-sync">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/icloud.webp" aria-label="Enlarge screenshot · iCloud sync settings in Tobi Do">
+    <img src="assets/screenshots/en/icloud.webp" width="1900" height="1425" alt="iCloud sync settings in Tobi Do" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">iPad</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Devices and sharing</p>
+            <h3 id="feature-title-sync">iCloud sync</h3>
+            <p>Keep your lists and tasks in sync across devices using your own Apple Account.</p>
+
+          </div>
+        </article><article class="feature-card group-connect" id="feature-sharing" aria-labelledby="feature-title-sharing">
+          <div class="card-photo">
+            <a class="photo-link" href="assets/screenshots/en/sharing.webp" aria-label="Enlarge screenshot · A shared list with participants and their permissions">
+    <img src="assets/screenshots/en/sharing.webp" width="350" height="305" alt="A shared list with participants and their permissions" loading="lazy" decoding="async">
+
+  </a>
+            <span class="photo-platform">Mac</span>
+          </div>
+          <div class="card-copy">
+            <p class="card-category">Devices and sharing</p>
+            <h3 id="feature-title-sharing">Shared lists</h3>
+            <p>Invite others to a list through iCloud. Choose who can view or edit it and keep changes in sync among participants.</p>
+
+          </div>
         </article>
-      </div>
-    </section>
-    <section class="screens-section" id="screenshots" aria-labelledby="screens-title">
-      <div class="shell">
-        <div class="section-intro">
-          <h2 id="screens-title">From your desk to wherever you go.</h2>
-          <p>The same lists on Mac, iPad and iPhone when you use iCloud.</p>
-        </div>
-        <div class="screens-grid">
-        <figure class="shot shot-0">
-          <div class="shot-image">
-
-            <a class="shot-link" href="assets/mac-quick-view.webp?v=186"><img src="assets/mac-quick-view.webp?v=186" alt="Quick View on Mac showing tasks due today" width="1280" height="800" loading="lazy" decoding="async"></a>
-          </div><figcaption><b>Mac</b><span>See what needs attention</span></figcaption>
-        </figure><figure class="shot shot-1">
-          <div class="shot-image">
-
-            <a class="shot-link" href="assets/ipad-board.webp?v=186"><img src="assets/ipad-board.webp?v=186" alt="Tobi Do on iPad showing three Kanban columns" width="2752" height="2064" loading="lazy" decoding="async"></a>
-          </div><figcaption><b>iPad</b><span>Move work through a board</span></figcaption>
-        </figure><figure class="shot shot-2">
-          <div class="shot-image">
-            <a class="shot-link" href="assets/iphone-tasks.webp?v=186"><img src="assets/iphone-tasks.webp?v=186" alt="A task list with sections in Tobi Do on iPhone" width="1206" height="2622" loading="lazy" decoding="async"></a>
-            <a class="shot-link" href="assets/iphone-detail.webp?v=186"><img src="assets/iphone-detail.webp?v=186" alt="A task detail in Tobi Do on iPhone" width="1206" height="2622" loading="lazy" decoding="async"></a>
-          </div><figcaption><b>iPhone</b><span>Take the details with you</span></figcaption>
-        </figure>
-        </div>
-      </div>
-    </section>
-    <section class="shell cloud-section" aria-labelledby="cloud-title">
-      <div class="cloud-art" aria-hidden="true"><div class="cloud-ring"></div><img src="assets/app-icon.png?v=186" width="100" height="100" alt="" loading="lazy"></div>
-      <div><h2 id="cloud-title">Your lists, on your Apple Account.</h2><p>Tobi Do works offline. With iCloud, your lists stay in sync across your Apple devices. When you share a list, the people you invite get the access you choose.</p>
-      <a class="text-link" href="privacy/">Read the privacy policy</a></div>
-    </section></main>
+    </div>
+  </section></main>
   <footer class="site-footer">
     <div class="shell footer-row">
-      <a class="brand" href="./"><img src="assets/app-icon.png?v=186" width="27" height="27" alt="">Tobi Do</a>
+      <a class="brand" href="./"><img src="assets/app-icon.png?v=994c11d887" width="31" height="31" alt="">Tobi Do</a>
       <div><a href="privacy/">Privacy</a><a href="support/">Support</a></div>
       <small>© 2026 Sander Voskuilen</small>
     </div>
