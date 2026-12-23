@@ -1,198 +1,94 @@
 {
   "en": {
-    "quick-add": {
-      "width": 640,
-      "height": 444
+    "board-dark": {
+      "width": 2048,
+      "height": 1536
     },
-    "quick-view": {
-      "width": 1280,
-      "height": 800
+    "board": {
+      "width": 2048,
+      "height": 1536
     },
-    "keyboard": {
-      "width": 560,
-      "height": 768
-    },
-    "due-date-detail": {
-      "width": 1206,
-      "height": 2622
-    },
-    "due-reminders": {
-      "width": 1206,
-      "height": 2622
-    },
-    "attachments-ios": {
-      "width": 1900,
-      "height": 1425
-    },
-    "formatting": {
+    "detail": {
       "width": 900,
-      "height": 450
+      "height": 1957
     },
-    "kanban-view": {
-      "width": 1900,
-      "height": 1425
-    },
-    "list-view": {
-      "width": 1900,
-      "height": 1425
-    },
-    "templates": {
+    "list": {
       "width": 900,
-      "height": 450
+      "height": 1957
     },
-    "folders": {
-      "width": 1248,
-      "height": 717
+    "mac-dark": {
+      "width": 1200,
+      "height": 790
     },
-    "pinned": {
-      "width": 1253,
-      "height": 717
+    "mac-today": {
+      "width": 1200,
+      "height": 790
     },
-    "list-divider": {
-      "width": 1377,
-      "height": 717
+    "mac": {
+      "width": 1200,
+      "height": 790
     },
-    "board-divider": {
-      "width": 1900,
-      "height": 1425
+    "pad-detail": {
+      "width": 2048,
+      "height": 1536
     },
-    "list-sections": {
-      "width": 1248,
-      "height": 717
-    },
-    "sorting": {
-      "width": 1248,
-      "height": 740
-    },
-    "bulk-move": {
-      "width": 1248,
-      "height": 717
-    },
-    "labels": {
+    "scheduled": {
       "width": 900,
-      "height": 450
+      "height": 1957
     },
-    "filters": {
-      "width": 1248,
-      "height": 717
+    "today": {
+      "width": 900,
+      "height": 1957
     },
-    "platform-mac": {
-      "width": 1280,
-      "height": 800
-    },
-    "platform-iphone": {
-      "width": 1206,
-      "height": 2622
-    },
-    "platform-ipad": {
-      "width": 1900,
-      "height": 1425
-    },
-    "icloud": {
-      "width": 1900,
-      "height": 1425
-    },
-    "sharing": {
-      "width": 350,
-      "height": 305
+    "tonight": {
+      "width": 900,
+      "height": 1957
     }
   },
   "nl": {
-    "quick-add": {
-      "width": 640,
-      "height": 444
+    "board-dark": {
+      "width": 2048,
+      "height": 1536
     },
-    "quick-view": {
-      "width": 1280,
-      "height": 800
+    "board": {
+      "width": 2048,
+      "height": 1536
     },
-    "keyboard": {
-      "width": 560,
-      "height": 768
-    },
-    "due-date-detail": {
-      "width": 1206,
-      "height": 2622
-    },
-    "due-reminders": {
-      "width": 1206,
-      "height": 2622
-    },
-    "attachments-ios": {
-      "width": 1900,
-      "height": 1425
-    },
-    "formatting": {
+    "detail": {
       "width": 900,
-      "height": 450
+      "height": 1957
     },
-    "kanban-view": {
-      "width": 1900,
-      "height": 1425
-    },
-    "list-view": {
-      "width": 1900,
-      "height": 1425
-    },
-    "templates": {
+    "list": {
       "width": 900,
-      "height": 450
+      "height": 1957
     },
-    "folders": {
-      "width": 1248,
-      "height": 720
+    "mac-dark": {
+      "width": 1200,
+      "height": 790
     },
-    "pinned": {
-      "width": 1253,
-      "height": 720
+    "mac-today": {
+      "width": 1200,
+      "height": 790
     },
-    "list-divider": {
-      "width": 1422,
-      "height": 720
+    "mac": {
+      "width": 1200,
+      "height": 790
     },
-    "board-divider": {
-      "width": 1900,
-      "height": 1425
+    "pad-detail": {
+      "width": 2048,
+      "height": 1536
     },
-    "list-sections": {
-      "width": 1248,
-      "height": 720
-    },
-    "sorting": {
-      "width": 1248,
-      "height": 743
-    },
-    "bulk-move": {
-      "width": 1248,
-      "height": 720
-    },
-    "labels": {
+    "scheduled": {
       "width": 900,
-      "height": 450
+      "height": 1957
     },
-    "filters": {
-      "width": 1248,
-      "height": 720
+    "today": {
+      "width": 900,
+      "height": 1957
     },
-    "platform-mac": {
-      "width": 1280,
-      "height": 800
-    },
-    "platform-iphone": {
-      "width": 1206,
-      "height": 2622
-    },
-    "platform-ipad": {
-      "width": 1900,
-      "height": 1425
-    },
-    "icloud": {
-      "width": 1900,
-      "height": 1425
-    },
-    "sharing": {
-      "width": 350,
-      "height": 305
+    "tonight": {
+      "width": 900,
+      "height": 1957
     }
   }
 }

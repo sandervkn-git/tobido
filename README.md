@@ -1,7 +1,16 @@
 # Tobi Do website
 
-[Live site](https://sandervkn-git.github.io/tobido/) · [Nederlandse versie](https://sandervkn-git.github.io/tobido/nl/)
+GitHub Pages publishes the root of `main` at https://sandervkn-git.github.io/tobido/. These public routes are also used from Tobi Do settings. Preserve the paths when updating the site.
 
-GitHub Pages publishes the root of `main`. Both homepages share the feature catalog in `site-copy.mjs`. Its screenshot IDs refer to localized WebP files in `assets/screenshots/en/` and `assets/screenshots/nl/`. Keep their width and height in `assets/screenshots/dimensions.json` in sync when replacing an image. Use captures of the native app with sample tasks and participants.
+| App Store Connect field | English | Nederlands |
+| --- | --- | --- |
+| Marketing URL | https://sandervkn-git.github.io/tobido/ | https://sandervkn-git.github.io/tobido/nl/ |
+| Support URL | https://sandervkn-git.github.io/tobido/support/ | https://sandervkn-git.github.io/tobido/nl/support/ |
+| Privacy Policy URL | https://sandervkn-git.github.io/tobido/privacy/ | https://sandervkn-git.github.io/tobido/nl/privacy/ |
+| User Privacy Choices URL (optional) | https://sandervkn-git.github.io/tobido/privacy/#choices | https://sandervkn-git.github.io/tobido/nl/privacy/#choices |
 
-Run `node scripts/build.mjs` after editing copy or images and commit all six regenerated HTML pages with the source changes. The privacy and support copy lives in `legal-copy.mjs`. Preview the checkout with a static HTTP server. The pages use relative links so the same files work under the GitHub Pages project path.
+Edit `site-copy.mjs`, `catalog.mjs` and `legal-copy.mjs`. Run `node scripts/build.mjs` and `node scripts/check.mjs` from the repository root and commit all six generated pages with the source files. No package installation is required. Preview over HTTP under the project prefix. Check both languages, mobile navigation, keyboard controls, dark mode and links with JavaScript disabled.
+
+The gallery uses localized native screenshots with demo data. For replacements, update the matching WebP files and dimensions in `assets/screenshots/`. The icon variants are the light and dark SetupFox exports from build 222. The illustrations are the Day and Night mountain scenes from the app. No external fonts or tracking scripts are used.
+
+When data handling or the support address changes, review both languages against the [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/#privacy), [version information](https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/) and [App Privacy fields](https://developer.apple.com/help/app-store-connect/reference/app-information/app-privacy/).

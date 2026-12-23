@@ -1,64 +1,99 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tobi Do Support · Tobi Do</title>
-  <meta name="description" content="Help with Tobi Do on iPhone, iPad and Mac.">
-  <meta name="theme-color" content="#fcf7ed">
+  <meta name="color-scheme" content="light dark">
+  <title>Tobi Do support · Tobi Do</title>
+  <meta name="description" content="Ask a question, report a problem or suggest a feature. Your email goes directly to Sander Voskuilen, the developer of Tobi Do.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Tobi Do Support · Tobi Do">
-  <meta property="og:description" content="Help with Tobi Do on iPhone, iPad and Mac.">
+  <meta property="og:title" content="Tobi Do support · Tobi Do">
+  <meta property="og:description" content="Ask a question, report a problem or suggest a feature. Your email goes directly to Sander Voskuilen, the developer of Tobi Do.">
   <meta property="og:url" content="https://sandervkn-git.github.io/tobido/support/">
-  <meta property="og:image" content="https://sandervkn-git.github.io/tobido/assets/app-icon.png?v=994c11d887">
+  <meta property="og:image" content="https://sandervkn-git.github.io/tobido/assets/app-icon.png?v=8a91f6f34e">
   <link rel="canonical" href="https://sandervkn-git.github.io/tobido/support/">
   <link rel="alternate" hreflang="en" href="https://sandervkn-git.github.io/tobido/support/">
   <link rel="alternate" hreflang="nl" href="https://sandervkn-git.github.io/tobido/nl/support/">
   <link rel="alternate" hreflang="x-default" href="https://sandervkn-git.github.io/tobido/support/">
-  <link rel="icon" type="image/png" href="../assets/app-icon.png?v=994c11d887">
-  <link rel="apple-touch-icon" href="../assets/app-icon.png?v=994c11d887">
-  <link rel="stylesheet" href="../site.css?v=ac768aed2a">
-
+  <link rel="icon" type="image/png" href="../assets/app-icon.png?v=8a91f6f34e">
+  <link rel="icon" type="image/png" media="(prefers-color-scheme:dark)" href="../assets/app-icon-dark.png?v=aa626882e7">
+  <link rel="apple-touch-icon" href="../assets/app-icon.png?v=8a91f6f34e">
+  <script>try {if (['light','dark'].includes(sessionStorage.tobiTheme)) document.documentElement.dataset.theme=sessionStorage.tobiTheme} catch {}</script>
+  <link rel="stylesheet" href="../site.css?v=982fdf28a1">
+  <script type="module" src="../showcase.mjs?v=84f90f02f5"></script>
 </head>
-<body>
+<body class="support">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell site-nav">
-      <a class="brand" href="../"><img src="../assets/app-icon.png?v=994c11d887" width="38" height="38" alt="">Tobi Do</a>
-      <nav class="site-links" aria-label="Main navigation">
-        <a href="../#screenshots">In the app</a>
-        <a href="../#features">Features</a>
+  <header class="mast">
+    <div class="shell bar">
+      <a class="brand" href="../"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/app-icon-dark.png?v=aa626882e7">
+    <img src="../assets/app-icon.png?v=8a91f6f34e" width="46" height="46" alt=""></picture>Tobi Do</a>
+      <nav id="links" aria-label="Main navigation">
+        <a href="../#screenshots">The app</a>
+        <a href="../#features">Features</a><a href="../support/" aria-current="page">Support</a><a href="../privacy/">Privacy</a>
       </nav>
-      <a class="language" href="../nl/support/" hreflang="nl" lang="nl" aria-label="Bekijk de site in het Nederlands">Nederlands</a>
+      <div class="options">
+        <a class="language" href="../nl/support/" hreflang="nl" lang="nl" aria-label="NL · Bekijk in het Nederlands"><svg class="symbol globe" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 11-20 0 10 10 0 0120 0ZM2 12h20M12 2c-5.7 5-5.7 15 0 20 5.7-5 5.7-15 0-20Z"/></svg>NL</a>
+        <button data-theme-toggle class="round" hidden aria-label="Dark appearance"><svg class="symbol moon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.4A9 9 0 019.6 3.5a9 9 0 1010.9 10.9Z"/></svg><svg class="symbol sun" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12a5 5 0 11-10 0 5 5 0 0110 0ZM12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/></svg></button>
+        <button data-menu class="round" hidden aria-label="Menu" aria-expanded="false" aria-controls="links"><svg class="symbol menu" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg class="symbol close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
     </div>
   </header>
-  <main id="main" tabindex="-1"><article class="shell legal-page">
-    <h1>Tobi Do Support</h1>
-    <p class="legal-intro">Help with Tobi Do on iPhone, iPad and Mac.</p>
-    <section class="legal-section">
-      <h2>Set up Quick Add and Quick View</h2>
-      <p>On Mac, enable Quick Add and Quick View in Tobi Do settings. The default shortcuts are Control–Option–Space to add a task and Control–Option–V to open Quick View. You can change both shortcuts in settings.</p>
+  <main id="main" tabindex="-1"><article class="legal shell">
+    <header>
+      <h1>Tobi Do support</h1>
+      <p>Ask a question, report a problem or suggest a feature. Your email goes directly to Sander Voskuilen, the developer of Tobi Do.</p>
+      <a class="cta" href="mailto:s.voskuilen@gmail.com"><svg class="symbol mail" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14q3 0 3 3v10q0 3-3 3H5q-3 0-3-3V7q0-3 3-3ZM3 6l9 7 9-7"/></svg> s.voskuilen@gmail.com</a>
+        <p class="hint">For a bug report, include your device, operating system, Tobi Do version and what happened. Hide personal information in screenshots. <a href="../privacy/#contact">Privacy policy</a></p>
+    </header>
+    <div class="reading">
+      <nav aria-label="On this page">
+        <h2>Frequently asked questions</h2>
+        <a href="#start">How do I get started?</a><a href="#icloud">Where did my lists go?</a><a href="#shortcuts">How do I add a task with Apple Shortcuts?</a><a href="#mac">Which keyboard shortcuts can I use on Mac?</a><a href="#reminders">Why didn’t I get a reminder?</a><a href="#updates">How do I change several tasks at once?</a><a href="#data">How can I manage my information?</a>
+      </nav>
+      <div class="topics">
+        <section id="start">
+          <h2>How do I get started?</h2>
+          <p>Tobi Do runs on iPhone, iPad and Mac with iOS 26, iPadOS 26 or macOS 26 or later. You can use local lists without an account. Create a list, tap or click the orange plus and type your first task.</p><p>Pick a date to see the task in Scheduled. Tasks due today also appear in Today. Set a time to put a task in the right part of your day.</p>
 
-    </section><section class="legal-section">
-      <h2>Check iCloud sync</h2>
-      <p>Check that your devices use the same Apple Account and that Tobi Do can use iCloud on each device. In Tobi Do settings, open iCloud and choose Refresh iCloud to check for changes.</p><p>For a shared list, ask the owner to check whether the invitation was accepted and whether your access allows editing.</p>
-      <ul class="legal-links"><li><a href="https://support.apple.com/en-us/118225">Manage iCloud sync on your devices</a></li></ul>
-    </section><section class="legal-section">
-      <h2>Troubleshoot reminders</h2>
-      <p>Check the task’s due date and reminder setting, then check whether your device allows notifications from Tobi Do. Each device uses its own notification permissions.</p>
+        </section>
+<section id="icloud">
+          <h2>Where did my lists go?</h2>
+          <p>In Settings → iCloud, check whether you opened on-device or iCloud lists. These are separate collections. Switching keeps both sets intact. Only the open collection provides tasks for widgets and reminders.</p><p>For iCloud lists, use the same Apple Account on each device and allow Tobi Do to use iCloud. In Tobi Do, choose Settings → iCloud → Refresh iCloud. For a shared list, ask the owner to check your invitation and editing permission.</p>
+          <a href="https://support.apple.com/en-us/118225">Manage iCloud sync</a>
+        </section>
+<section id="shortcuts">
+          <h2>How do I add a task with Apple Shortcuts?</h2>
+          <p>Open Shortcuts, find Tobi Do and choose Quick Add. Enter a title, priority, date, optional time and list. Turn off Ask for Date to skip both the date and time.</p><p>To choose your own order, pick actions from Task Input. Pass their outputs to Create Task as the final step. Only a title and list are required. You can also set a fixed list or priority. A time always needs a date.</p>
 
-    </section><section class="legal-section">
-      <h2>Technical support</h2>
-      <p>Technical support messages go to Sander Voskuilen’s Gmail inbox. He uses and keeps them as needed to answer and follow up on technical questions.</p>
-      <ul class="legal-links"><li><a href="mailto:s.voskuilen@gmail.com">s.voskuilen@gmail.com</a></li></ul>
-    </section>
-  </article></main>
-  <footer class="site-footer">
-    <div class="shell footer-row">
-      <a class="brand" href="../"><img src="../assets/app-icon.png?v=994c11d887" width="31" height="31" alt="">Tobi Do</a>
-      <div><a href="../privacy/">Privacy</a><a href="../support/" aria-current="page">Support</a></div>
-      <small>© 2026 Sander Voskuilen</small>
+        </section>
+<section id="mac">
+          <h2>Which keyboard shortcuts can I use on Mac?</h2>
+          <p>Turn on Quick Add and Quick View in Tobi Do settings. Press Control + Option + Space to add a task or Control + Option + V to see your tasks. You can change both shortcuts.</p><p>When creating a task, use Tab to move to the next field and Shift + Tab to go back.</p>
+
+        </section>
+<section id="reminders">
+          <h2>Why didn’t I get a reminder?</h2>
+          <p>Check the date and reminder on the task. On each device, make sure Tobi Do can send notifications and that Focus isn’t silencing them. Check that you have the right collection of lists open.</p>
+
+        </section>
+<section id="updates">
+          <h2>How do I change several tasks at once?</h2>
+          <p>Open a list, enter selection mode and select your tasks. Use the action bar to choose a new list or priority for the selection.</p>
+
+        </section>
+<section id="data">
+          <h2>How can I manage my information?</h2>
+          <p>You can find support and privacy links under Settings → General. Learn how to delete tasks, stop sharing and revoke permissions.</p>
+          <a href="../privacy/#choices">Manage and delete your data</a>
+        </section>
+        <a href="#main">Back to top ↑</a>
+      </div>
     </div>
-  </footer>
+  </article></main>
+  <footer class="shell footer"><a class="brand" href="../"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/app-icon-dark.png?v=aa626882e7">
+    <img src="../assets/app-icon.png?v=8a91f6f34e" width="46" height="46" alt=""></picture>Tobi Do</a><div><a href="../support/" aria-current="page">Support</a><a href="../privacy/">Privacy</a></div><small>© 2026 Sander Voskuilen</small></footer>
 </body>
 </html>

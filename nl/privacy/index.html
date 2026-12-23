@@ -1,72 +1,98 @@
 <!doctype html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacyverklaring Tobi Do · Tobi Do</title>
-  <meta name="description" content="Deze verklaring geldt voor Tobi Do op iPhone, iPad en Mac en voor deze website. Sander Voskuilen ontwikkelt Tobi Do. Ingangsdatum 6 december 2026.">
-  <meta name="theme-color" content="#fcf7ed">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacyverklaring · Tobi Do</title>
+  <meta name="description" content="Deze verklaring geldt voor Tobi Do op iPhone, iPad en Mac en voor deze website. Sander Voskuilen ontwikkelt Tobi Do. Bijgewerkt op 23 december 2026.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Privacyverklaring Tobi Do · Tobi Do">
-  <meta property="og:description" content="Deze verklaring geldt voor Tobi Do op iPhone, iPad en Mac en voor deze website. Sander Voskuilen ontwikkelt Tobi Do. Ingangsdatum 6 december 2026.">
+  <meta property="og:title" content="Privacyverklaring · Tobi Do">
+  <meta property="og:description" content="Deze verklaring geldt voor Tobi Do op iPhone, iPad en Mac en voor deze website. Sander Voskuilen ontwikkelt Tobi Do. Bijgewerkt op 23 december 2026.">
   <meta property="og:url" content="https://sandervkn-git.github.io/tobido/nl/privacy/">
-  <meta property="og:image" content="https://sandervkn-git.github.io/tobido/assets/app-icon.png?v=994c11d887">
+  <meta property="og:image" content="https://sandervkn-git.github.io/tobido/assets/app-icon.png?v=8a91f6f34e">
   <link rel="canonical" href="https://sandervkn-git.github.io/tobido/nl/privacy/">
   <link rel="alternate" hreflang="en" href="https://sandervkn-git.github.io/tobido/privacy/">
   <link rel="alternate" hreflang="nl" href="https://sandervkn-git.github.io/tobido/nl/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://sandervkn-git.github.io/tobido/privacy/">
-  <link rel="icon" type="image/png" href="../../assets/app-icon.png?v=994c11d887">
-  <link rel="apple-touch-icon" href="../../assets/app-icon.png?v=994c11d887">
-  <link rel="stylesheet" href="../../site.css?v=ac768aed2a">
-
+  <link rel="icon" type="image/png" href="../../assets/app-icon.png?v=8a91f6f34e">
+  <link rel="icon" type="image/png" media="(prefers-color-scheme:dark)" href="../../assets/app-icon-dark.png?v=aa626882e7">
+  <link rel="apple-touch-icon" href="../../assets/app-icon.png?v=8a91f6f34e">
+  <script>try {if (['light','dark'].includes(sessionStorage.tobiTheme)) document.documentElement.dataset.theme=sessionStorage.tobiTheme} catch {}</script>
+  <link rel="stylesheet" href="../../site.css?v=982fdf28a1">
+  <script type="module" src="../../showcase.mjs?v=84f90f02f5"></script>
 </head>
-<body>
+<body class="privacy">
   <a class="skip" href="#main">Naar de inhoud</a>
-  <header class="site-header">
-    <div class="shell site-nav">
-      <a class="brand" href="../../nl/"><img src="../../assets/app-icon.png?v=994c11d887" width="38" height="38" alt="">Tobi Do</a>
-      <nav class="site-links" aria-label="Hoofdnavigatie">
-        <a href="../../nl/#screenshots">In de app</a>
-        <a href="../../nl/#features">Functies</a>
+  <header class="mast">
+    <div class="shell bar">
+      <a class="brand" href="../../nl/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/app-icon-dark.png?v=aa626882e7">
+    <img src="../../assets/app-icon.png?v=8a91f6f34e" width="46" height="46" alt=""></picture>Tobi Do</a>
+      <nav id="links" aria-label="Hoofdnavigatie">
+        <a href="../../nl/#screenshots">De app</a>
+        <a href="../../nl/#features">Functies</a><a href="../../nl/support/">Support</a><a href="../../nl/privacy/" aria-current="page">Privacy</a>
       </nav>
-      <a class="language" href="../../privacy/" hreflang="en" lang="en" aria-label="View the site in English">English</a>
+      <div class="options">
+        <a class="language" href="../../privacy/" hreflang="en" lang="en" aria-label="EN · View in English"><svg class="symbol globe" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 11-20 0 10 10 0 0120 0ZM2 12h20M12 2c-5.7 5-5.7 15 0 20 5.7-5 5.7-15 0-20Z"/></svg>EN</a>
+        <button data-theme-toggle class="round" hidden aria-label="Donkere weergave"><svg class="symbol moon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.4A9 9 0 019.6 3.5a9 9 0 1010.9 10.9Z"/></svg><svg class="symbol sun" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12a5 5 0 11-10 0 5 5 0 0110 0ZM12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/></svg></button>
+        <button data-menu class="round" hidden aria-label="Menu" aria-expanded="false" aria-controls="links"><svg class="symbol menu" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg class="symbol close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
     </div>
   </header>
-  <main id="main" tabindex="-1"><article class="shell legal-page">
-    <h1>Privacyverklaring Tobi Do</h1>
-    <p class="legal-intro">Deze verklaring geldt voor Tobi Do op iPhone, iPad en Mac en voor deze website. Sander Voskuilen ontwikkelt Tobi Do. Ingangsdatum 6 december 2026.</p>
-    <section class="legal-section">
-      <h2>Wat de app bewaart</h2>
-      <p>Tobi Do bewaart de werkruimte die je maakt of bewerkt op je apparaat. Dat omvat lijsten, mappen, secties, taken en subtaken, beschrijvingen, labels, links, bijlagen, sjablonen, datums, prioriteiten en instellingen voor weergaven en herinneringen. De app gebruikt die gegevens om je werk te ordenen en je herinneringen te plannen.</p><p>Je kunt lokaal met taken werken zonder Tobi Do-account. De app gebruikt geen advertentie- of analysetrackers. Tobi Do heeft geen eigen server voor je werkruimte.</p>
+  <main id="main" tabindex="-1"><article class="legal shell">
+    <header>
+      <h1>Privacyverklaring</h1>
+      <p>Deze verklaring geldt voor Tobi Do op iPhone, iPad en Mac en voor deze website. Sander Voskuilen ontwikkelt Tobi Do. Bijgewerkt op 23 december 2026.</p>
+      <a href="#choices">Gegevens beheren <svg class="symbol down" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+    </header>
+    <div class="reading">
+      <nav aria-label="Op deze pagina">
+        <h2>Op deze pagina</h2>
+        <a href="#app">Wat bewaart Tobi Do?</a><a href="#icloud">iCloud en gedeelde lijsten</a><a href="#access">Contacten, meldingen en widgets</a><a href="#shortcuts">Apple Opdrachten en Siri</a><a href="#choices">Gegevens beheren en verwijderen</a><a href="#contact">Support en privacyvragen</a><a href="#website">Website en dienstverleners</a>
+      </nav>
+      <div class="topics">
+        <section id="app">
+          <h2>Wat bewaart Tobi Do?</h2>
+          <p>Je kunt Tobi Do lokaal gebruiken zonder Tobi Do-account. De app heeft geen eigen server voor je taken, verkoopt geen gegevens en bevat geen advertentie- of analysetrackers.</p><p>De app bewaart op je apparaat wat je invoert of wijzigt, zoals lijsten, mappen, secties, taken, subtaken, notities, links, bijlagen, labels, sjablonen, prioriteiten, datums en voorkeuren. Daarmee toont en ordent de app je werk en plant hij je herinneringen.</p>
 
-    </section><section class="legal-section">
-      <h2>Synchroniseren en delen via iCloud</h2>
-      <p>Als iCloud beschikbaar is en je Tobi Do toegang geeft, synchroniseert Apple CloudKit de gegevens die daarvoor in aanmerking komen tussen apparaten met dezelfde Apple Account. Apple bewaart die gegevens in de privédatabase van CloudKit die bij je account hoort. De ontwikkelaar heeft geen toegang tot je werkruimte, waaronder je taken, lijsten, notities en bijlagen, en kan die inhoud niet opvragen, verstrekken of namens jou verwijderen.</p><p>Als je kiest om een lijst te delen, maakt CloudKit de inhoud toegankelijk voor de deelnemers die je uitnodigt. Jij bepaalt hun toegangsrechten. Wijzigingen van deelnemers met bewerkrechten worden met de anderen gesynchroniseerd.</p>
-      <ul class="legal-links"><li><a href="https://www.apple.com/legal/privacy/nl/">Privacybeleid van Apple</a></li><li><a href="https://support.apple.com/nl-nl/118225">iCloud-synchronisatie beheren</a></li></ul>
-    </section><section class="legal-section">
-      <h2>Contacten en meldingen</h2>
-      <p>Als je toegang tot Contacten geeft, kan Tobi Do bij deelnemers aan gedeelde lijsten een naam en foto uit je adresboek tonen. De app zoekt die gegevens op je apparaat op en houdt die adresboekgegevens lokaal. Herinneringen gebruiken het meldingssysteem van Apple en volgen de meldingsrechten op je apparaat.</p><p>Je kunt de toestemming voor Contacten en meldingen intrekken in de instellingen van je apparaat. Daar kun je ook iCloud-synchronisatie beheren. In Tobi Do kun je deelnemers verwijderen of stoppen met het delen van lijsten waarvan jij de eigenaar bent.</p>
+        </section>
+<section id="icloud">
+          <h2>iCloud en gedeelde lijsten</h2>
+          <p>Lokale lijsten en iCloud-lijsten blijven gescheiden. Als je iCloud-lijsten gebruikt, synchroniseert Apple CloudKit de daarvoor bestemde gegevens via je Apple Account. Je eigen lijsten staan in je privéopslag bij Apple. De ontwikkelaar kan je werkruimte niet inzien, opvragen of voor je wissen.</p><p>Deel je een lijst, dan krijgen de uitgenodigde deelnemers via iCloud toegang tot de inhoud, inclusief notities en bijlagen. Afhankelijk van de deelinstellingen kunnen ze ook wijzigingen aanbrengen. Namen en toegewezen taken kunnen zichtbaar zijn voor andere deelnemers.</p>
+          <a href="https://www.apple.com/legal/privacy/">Privacybeleid van Apple</a><a href="https://support.apple.com/nl-nl/118225">iCloud-synchronisatie beheren</a>
+        </section>
+<section id="access">
+          <h2>Contacten, meldingen en widgets</h2>
+          <p>Geef je toestemming voor Contacten, dan kan Tobi Do de gegevens van deelnemers aan gedeelde lijsten op je apparaat vergelijken met je adresboek om namen en foto’s te tonen. Adresboekgegevens blijven op je apparaat.</p><p>De app gebruikt de geopende lijsten om lokale herinneringen te plannen en widgets te vullen. Taakgegevens kunnen zichtbaar zijn op het scherm van je apparaat. Je bepaalt zelf welke widgets je plaatst en welke meldingsvoorvertoningen je toestaat.</p>
 
-    </section><section class="legal-section">
-      <h2>Bewaren en verwijderen</h2>
-      <p>De inhoud van je werkruimte blijft op je apparaat staan en, als synchronisatie aanstaat, in iCloud totdat je die inhoud verwijdert. Je kunt taken en lijsten waarvan jij de eigenaar bent in de app verwijderen. Gesynchroniseerde verwijderingen bereiken je andere apparaten zodra die synchroniseren. Tobi Do kan bijhouden welke items zijn verwijderd om die verwijdering betrouwbaar te synchroniseren.</p><p>Als je iCloud-synchronisatie uitzet, stopt de synchronisatie op dat apparaat. Kopieën en reservekopieën die Apple bewaart, beheer je via je Apple Account en iCloud-instellingen. Een deelnemer kan een eigen kopie hebben bewaard van gegevens die eerder met diegene zijn gedeeld.</p>
-      <ul class="legal-links"><li><a href="https://support.apple.com/nl-nl/118225">iCloud-synchronisatie beheren</a></li></ul>
-    </section><section class="legal-section">
-      <h2>Gegevens bij technische ondersteuning</h2>
-      <p>Bij contact over technische ondersteuning worden de gegevens in je bericht en de gegevens die nodig zijn om te antwoorden gebruikt en bewaard zolang dat voor de ondersteuning nodig is.</p>
+        </section>
+<section id="shortcuts">
+          <h2>Apple Opdrachten en Siri</h2>
+          <p>Als je een opdracht uitvoert, gebruikt Tobi Do de opgegeven waarden om taken en lijsten te zoeken, te maken of aan te passen. Je kunt resultaten doorgeven aan volgende acties, ook van andere apps. Controleer de stappen van een opdracht voordat je die uitvoert. Voor spraakinvoer via Siri gelden de instellingen en het privacybeleid van Apple.</p>
 
-    </section><section class="legal-section">
-      <h2>Hosting van de website</h2>
-      <p>Deze website gebruikt geen advertentie- of analysetrackers. GitHub Pages host de site en registreert IP-adressen van bezoekers voor beveiligingsdoeleinden. In het privacybeleid van GitHub lees je hoe GitHub daarmee omgaat.</p>
-      <ul class="legal-links"><li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages en bezoekersgegevens</a></li><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacybeleid van GitHub</a></li></ul>
-    </section>
-  </article></main>
-  <footer class="site-footer">
-    <div class="shell footer-row">
-      <a class="brand" href="../../nl/"><img src="../../assets/app-icon.png?v=994c11d887" width="31" height="31" alt="">Tobi Do</a>
-      <div><a href="../../nl/privacy/" aria-current="page">Privacy</a><a href="../../nl/support/">Support</a></div>
-      <small>© 2026 Sander Voskuilen</small>
+        </section>
+<section id="choices">
+          <h2>Gegevens beheren en verwijderen</h2>
+          <p>Taken en lijsten blijven bewaard tot je ze in de betreffende verzameling verwijdert. Verwijder eigen taken of lijsten in de app. Bij iCloud worden deze wijzigingen doorgegeven zodra de andere apparaten synchroniseren. Een verwijderregistratie kan bewaard blijven om de wijziging door te geven.</p><p>Wisselen van verzameling of uitschakelen van synchronisatie wist geen opgeslagen gegevens. Beheer iCloud-opslag en reservekopieën via je Apple Account. Als eigenaar kun je deelnemers verwijderen of stoppen met delen. Eerder gemaakte kopieën bij anderen blijven mogelijk bestaan.</p><p>Je kunt toegang tot Contacten en meldingen intrekken in de systeeminstellingen. Verwijder widgets op je apparaat en wijzig of verwijder automatiseringen in Opdrachten.</p>
+          <a href="https://support.apple.com/nl-nl/118225">iCloud-synchronisatie beheren</a>
+        </section>
+<section id="contact">
+          <h2>Support en privacyvragen</h2>
+          <p>Stuur je een e-mail, dan ontvangt Sander Voskuilen je e-mailadres, bericht en eventuele bijlagen via Gmail. Hij gebruikt en bewaart ze zolang dat nodig is om je vraag te beantwoorden en op te volgen. Stuur alleen informatie die nodig is om je te helpen.</p><p>Mail voor privacyvragen of om inzage in of verwijdering van je correspondentie te vragen. Gebruik voor de inhoud van je lijsten de stappen hierboven.</p>
+          <a href="mailto:s.voskuilen@gmail.com">s.voskuilen@gmail.com</a><a href="https://policies.google.com/privacy">Privacybeleid van Google</a>
+        </section>
+<section id="website">
+          <h2>Website en dienstverleners</h2>
+          <p>Deze site gebruikt geen advertentie- of analysetrackers. GitHub Pages verzorgt de hosting en registreert IP-adressen voor beveiliging. De weergavekeuze voor dag of nacht wordt in je browsersessie bewaard. Je kunt de keuze wissen door het tabblad te sluiten.</p><p>Voor persoonsgegevens die de ontwikkelaar aan dienstverleners doorgeeft, geldt ten minste dezelfde bescherming als in deze verklaring. Hieronder lees je hoe GitHub omgaat met bezoekersgegevens.</p>
+          <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Bezoekersgegevens bij GitHub Pages</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacybeleid van GitHub</a>
+        </section>
+        <a href="#main">Naar boven ↑</a>
+      </div>
     </div>
-  </footer>
+  </article></main>
+  <footer class="shell footer"><a class="brand" href="../../nl/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/app-icon-dark.png?v=aa626882e7">
+    <img src="../../assets/app-icon.png?v=8a91f6f34e" width="46" height="46" alt=""></picture>Tobi Do</a><div><a href="../../nl/support/">Support</a><a href="../../nl/privacy/" aria-current="page">Privacy</a></div><small>© 2026 Sander Voskuilen</small></footer>
 </body>
 </html>
