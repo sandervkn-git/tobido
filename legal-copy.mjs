@@ -51,6 +51,7 @@ export const legalCopy = {
         ]],
         ['icloud', 'iCloud en gedeelde lijsten', [
           'Lokale lijsten en iCloud-lijsten blijven gescheiden. Als je iCloud-lijsten gebruikt, synchroniseert Apple CloudKit de daarvoor bestemde gegevens via je Apple Account. Je eigen lijsten staan in je privéopslag bij Apple. De ontwikkelaar kan je werkruimte niet inzien, opvragen of voor je wissen.',
+          'Via iCloud kunnen ook voorkeuren tussen je apparaten worden uitgewisseld. De kleuren en symbolen van vaste tabbladen zoals Vandaag kunnen ook synchroniseren als je lokale lijsten bekijkt. De inhoud van die lokale lijsten blijft op het apparaat. Bij iCloud-lijsten kunnen ook je instellingen voor herinneringen synchroniseren. Je geeft op elk apparaat apart toestemming voor meldingen.',
           'Deel je een lijst, dan krijgen de uitgenodigde deelnemers via iCloud toegang tot de inhoud, inclusief notities en bijlagen. Afhankelijk van de deelinstellingen kunnen ze ook wijzigingen aanbrengen. Namen en toegewezen taken kunnen zichtbaar zijn voor andere deelnemers.'
         ], [['Privacybeleid van Apple', apple], syncNL]],
         ['access', 'Contacten, meldingen en widgets', [
@@ -63,6 +64,7 @@ export const legalCopy = {
         ['choices', 'Gegevens beheren en verwijderen', [
           'Taken en lijsten blijven bewaard tot je ze in de betreffende verzameling verwijdert. Verwijder eigen taken of lijsten in de app. Bij iCloud worden deze wijzigingen doorgegeven zodra de andere apparaten synchroniseren. Een verwijderregistratie kan bewaard blijven om de wijziging door te geven.',
           'Wisselen van verzameling of uitschakelen van synchronisatie wist geen opgeslagen gegevens. Beheer iCloud-opslag en reservekopieën via je Apple Account. Als eigenaar kun je deelnemers verwijderen of stoppen met delen. Eerder gemaakte kopieën bij anderen blijven mogelijk bestaan.',
+          'Als er op je Mac een lokale herstelkopie van je werkruimte staat, kan die nog oudere taken en bijlagen bevatten. Een taak verwijderen uit je actieve lijst wist zo’n aparte kopie niet. Houd daar rekening mee als je gegevens herstelt.',
           'Je kunt toegang tot Contacten en meldingen intrekken in de systeeminstellingen. Verwijder widgets op je apparaat en wijzig of verwijder automatiseringen in Opdrachten.'
         ], [syncNL]],
         ['contact', 'Support en privacyvragen', [
@@ -119,6 +121,7 @@ export const legalCopy = {
         ]],
         ['icloud', 'iCloud and shared lists', [
           'On-device and iCloud lists stay separate. When you use iCloud lists, Apple CloudKit syncs eligible data through your Apple Account. Your own lists are stored in your private storage at Apple. The developer cannot access, retrieve or delete your workspace on your behalf.',
+          'iCloud can also sync preferences between devices. Colors and icons for built-in tabs such as Today can sync even while you use on-device lists. The contents of those local lists stay on the device. When you use iCloud lists, reminder preferences can also sync. You control notification permission on each device.',
           'When you share a list, invited participants can access its contents through iCloud, including notes and attachments. Their permissions determine whether they can make changes. Names and task assignments may be visible to other participants.'
         ], [['Apple Privacy Policy', apple], syncEN]],
         ['access', 'Contacts, notifications and widgets', [
@@ -131,6 +134,7 @@ export const legalCopy = {
         ['choices', 'Manage and delete your data', [
           'Tasks and lists stay in their collection until you delete them. Delete your own tasks or lists in the app. For iCloud lists, deletions reach your other devices when they sync. Tobi Do may keep a deletion record to propagate the change.',
           'Switching collections or turning off sync does not erase stored data. Manage iCloud storage and backups through your Apple Account. As a list owner, you can remove participants or stop sharing. Others may retain copies they made earlier.',
+          'If your Mac has a separate local recovery copy of your workspace, it may still contain older tasks and attachments. Deleting a task from your active list does not erase it from that copy. Keep this in mind when restoring data.',
           'Revoke Contacts and notification permissions in system settings. Remove widgets on your device and edit or delete automations in Shortcuts.'
         ], [syncEN]],
         ['contact', 'Support and privacy requests', [
